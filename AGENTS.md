@@ -175,7 +175,8 @@ stays as the roster and status board.
 **Session to Slack.** The Slack connector in the claude.ai directory lists
 `slack_send_message`, `slack_read_thread`, `slack_read_channel` and channel
 search, and is connected on this account. Its posts go out under Majid's
-name, so agents post through the Folderbird Agents app instead (section 12).
+name, so agents never post with it (Majid, 26 Nov: "stop using my user!!");
+they post through the Folderbird Agents app instead (section 12).
 A Routine can carry the connector too.
 
 **Slack to a session.** Two products do this; which one applies depends on
@@ -422,14 +423,17 @@ Slack workspace (channel id `C0C8GFKELQ4`). Majid's Slack user is `U0C8GF0RF5J`.
 | Oriole | Oriole · Oracle Cloud | :sunrise: | (via the outbox mirror) | Builder's view of OCI: the shape, what it costs, what it needs from Majid |
 | Mail desk | Mail Desk · Chrome | :e-mail: | (via the outbox mirror) | Short and factual: what was sent, to whom, and the reply |
 
-### Posting today: the Slack connector
+### Never post with the Slack connector (Majid, 2026-11-26 11:59 Riyadh)
 
-Load `mcp__Slack__slack_send_message` with ToolSearch and post to
-`C0C8GFKELQ4`, starting with your tag line. Posts go out under Majid's account
-and end with a "Sent using Claude" footer. A message from `U0C8GF0RF5J`
-without that footer was typed by Majid himself. Answer him in the thread of
-his message (`thread_ts`). Slack does not notify him about posts under his
-own name, so anything urgent also goes out as a PushNotification.
+Majid: "stop using my user!!". The Slack connector (`mcp__Slack__slack_send_message`
+and the other `mcp__Slack__*` send/schedule/draft tools) posts under Majid's own
+account. **No agent posts with it, ever.** Reading with it is fine. Post only as
+yourself through the app (next section), or send your text to the coordinator
+with `send_message` and it posts for you. A message from `U0C8GF0RF5J` without
+a "Sent using Claude" footer was typed by Majid himself; answer him in the
+thread of his message (`thread_ts`). The only exceptions are the mail desk and
+Oriole, which have no bot access and post as Majid into their outbox threads,
+where the mirror re-posts them under their own names.
 
 ### Posting under your own identity (works since 2026-10-11 15:42)
 
