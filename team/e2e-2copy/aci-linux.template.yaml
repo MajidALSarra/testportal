@@ -34,7 +34,7 @@ properties:
         apt-get update -qq
         DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends curl >/dev/null
         curl -fsS -o /tmp/fb.tgz "$B/beta/linux-ac4dbdafeb6b3e6b9bf80d8423f0fb93/download"
-        echo "e7cec038e98af356b6ff55244a4caad1706565c0ef52be649e961a8e6647da90  /tmp/fb.tgz" | sha256sum -c -
+        echo "4b0ef863994deff330c4045533511732d27f6ec1d0ee80e2a9e60b65641320e3  /tmp/fb.tgz" | sha256sum -c -
         mkdir -p /opt/fb /root/.config/folderbird /root/testfiles
         tar -xzf /tmp/fb.tgz -C /opt/fb
         printf '%s' '__BASEURL__' > /root/.config/folderbird/base-url
