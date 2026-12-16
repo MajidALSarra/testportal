@@ -11,14 +11,20 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
 
-      - name: Toolchain versions
+      # Xcode 26 / the iOS 26 SDK: the macOS 26 image's default Xcode is a 26.x; this pins the NEWEST 26.x on the
+      # image (and says which), so a default moving under us cannot change what was tested.
+      - name: Select Xcode 26
         run: |
+          latest=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$latest" ]; then sudo xcode-select -s "$latest/Contents/Developer"; fi
+          echo "DEVELOPER_DIR=$(xcode-select -p)"
           xcodebuild -version
           swift --version
+          xcodebuild -showsdks 2>/dev/null | grep -i "iphonesimulator" || true
 
       - name: Install XcodeGen
         run: brew install xcodegen

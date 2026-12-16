@@ -184,3 +184,26 @@ The app reads a few launch-environment variables **only when `FB_UITEST=1`** (`F
 reset, server URL, pre-seeded key, animations off); a normal launch never carries them. Views the tests drive carry
 `accessibilityIdentifier`s (`signin.*`, `devices.*`, `device.row.<online|offline>.<id>`, `browse.*`, `console.*`,
 `settings.*`) — keep them when restyling.
+
+## App Store / TestFlight readiness
+
+What is in the repo already: two bundle ids (`com.folderbird.companion`, `com.folderbird.companion.share`), the
+App Group `group.com.folderbird.companion` and the shared keychain group on both targets (`project.yml`), privacy
+manifests in both bundles, `ITSAppUsesNonExemptEncryption=false`, the `folderbird://` URL scheme, launch screen and
+orientations, and CI that compiles everything with Xcode 26 / the iOS 26 SDK (`ios-build.yml`). Version is
+`MARKETING_VERSION` 1.0.0; the build number is set per upload.
+
+`ios-testflight.yml` archives and uploads a signed build to TestFlight's internal track with Xcode cloud signing
+(an App Store Connect API key, no stored certificates). It cannot run until the **Apple Developer account holder**
+provides, as repository secrets, `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_PRIVATE_KEY` — which means,
+in order:
+
+1. Apple Developer Program membership (yearly fee, Apple's agreements accepted in the account) — owner only.
+2. In App Store Connect: the app record for `com.folderbird.companion` (name, primary language, SKU) and, under
+   Users and Access → Integrations, an API key with the App Manager role; its Key ID, Issuer ID and `.p8` file.
+3. The four secrets on the repository. Then **Actions → iOS TestFlight (internal) → Run workflow**.
+4. Internal testers (up to 100 App Store Connect users) get the build in the TestFlight app; a team iPhone signed
+   into one of those Apple IDs can then test sign-in, Share to Folderbird and download against a test PC.
+
+Later, for the public listing: screenshots (6.9" and 13" sizes), the App Privacy answers (same facts as the Android
+Data safety form), a review account with one PC online, and the age rating questionnaire. None of that is started.
