@@ -51,8 +51,11 @@ jobs:
 
       - name: Select Xcode 26
         run: |
-          latest=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
-          if [ -n "$latest" ]; then sudo xcode-select -s "$latest/Contents/Developer"; fi
+          picked=""
+          for x in $(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -Vr); do
+            if DEVELOPER_DIR="$x/Contents/Developer" xcodebuild -showsdks 2>/dev/null | grep -q "iphoneos"; then picked="$x"; break; fi
+          done
+          if [ -n "$picked" ]; then sudo xcode-select -s "$picked/Contents/Developer"; fi
           xcodebuild -version
 
       - name: Install XcodeGen
