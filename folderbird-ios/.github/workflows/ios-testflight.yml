@@ -3,12 +3,18 @@ name: iOS TestFlight (internal)
 # Builds a SIGNED App Store archive of the app + Share extension and uploads it to TestFlight (internal testing).
 # Everything here waits on four repository secrets that only the Apple Developer account holder can create:
 #   APPLE_TEAM_ID     the 10-character Team ID
-#   ASC_KEY_ID        App Store Connect API key ID        (App Store Connect → Users and Access → Integrations)
+#   ASC_KEY_ID        App Store Connect API key ID        (App Store Connect → Users and Access → Integrations → Team Keys)
 #   ASC_ISSUER_ID     the issuer ID shown on that page
 #   ASC_PRIVATE_KEY   the AuthKey_<KEY_ID>.p8 contents, base64-encoded (one line)
-# Signing is Xcode "cloud" automatic signing driven by that key (-allowProvisioningUpdates): no certificates or
-# profiles are stored anywhere; Xcode registers the two App IDs, the App Group and the keychain group itself.
-# The app record (bundle id com.folderbird.companion) must already exist in App Store Connect.
+# The key needs the ADMIN role (or App Manager with "Access to Cloud Managed Distribution Certificate" ticked):
+# the runner has no certificate of its own, so Xcode cloud signing must be allowed to create/use the team's
+# cloud-managed Apple Distribution certificate. Signing is automatic (-allowProvisioningUpdates), driven by that
+# key; nothing is stored anywhere. The archive is signed with the DISTRIBUTION identity straight away, so no
+# development profile (which would need a registered device) is ever requested.
+# One-time portal steps before the first run (xcodebuild cannot do these): the app record for
+# com.folderbird.companion in App Store Connect, and in Certificates, Identifiers & Profiles the App Group
+# group.com.folderbird.companion plus the two App IDs (com.folderbird.companion, com.folderbird.companion.share)
+# with App Groups enabled and that group assigned. Xcode then creates the profiles itself.
 # Nothing public happens: an upload lands in TestFlight's internal track and goes nowhere until a person acts.
 on:
   workflow_dispatch:
@@ -84,6 +90,7 @@ jobs:
           xcodebuild archive -project Folderbird.xcodeproj -scheme Folderbird -configuration Release \
             -destination 'generic/platform=iOS' -archivePath build/Folderbird.xcarchive \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CURRENT_PROJECT_VERSION="$num" \
+            CODE_SIGN_IDENTITY="Apple Distribution" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8" \
             -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \

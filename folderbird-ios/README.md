@@ -199,10 +199,15 @@ provides, as repository secrets, `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID` 
 in order:
 
 1. Apple Developer Program membership (yearly fee, Apple's agreements accepted in the account) — owner only.
-2. In App Store Connect: the app record for `com.folderbird.companion` (name, primary language, SKU) and, under
-   Users and Access → Integrations, an API key with the App Manager role; its Key ID, Issuer ID and `.p8` file.
-3. The four secrets on the repository. Then **Actions → iOS TestFlight (internal) → Run workflow**.
-4. Internal testers (up to 100 App Store Connect users) get the build in the TestFlight app; a team iPhone signed
+2. In Certificates, Identifiers & Profiles: the App Group `group.com.folderbird.companion`, and the two App IDs
+   `com.folderbird.companion` and `com.folderbird.companion.share` with App Groups enabled and that group assigned
+   (automatic signing creates profiles, not App Groups).
+3. In App Store Connect: the app record for `com.folderbird.companion` (name, primary language, SKU) and, under
+   Users and Access → Integrations → Team Keys, an API key with the **Admin** role (App Manager works only with
+   "Access to Cloud Managed Distribution Certificate" ticked); its Key ID, Issuer ID and `.p8` file.
+4. The four secrets on the repository. Then **Actions → iOS TestFlight (internal) → Run workflow**. The archive is
+   signed with the Apple Distribution identity directly, so no device has to be registered first.
+5. Internal testers (up to 100 App Store Connect users) get the build in the TestFlight app; a team iPhone signed
    into one of those Apple IDs can then test sign-in, Share to Folderbird and download against a test PC.
 
 Later, for the public listing: screenshots (6.9" and 13" sizes), the App Privacy answers (same facts as the Android
