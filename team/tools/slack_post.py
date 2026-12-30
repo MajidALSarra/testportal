@@ -27,6 +27,7 @@ AGENTS = {
     "linnet": ("Linnet · App", ":swan:"),
     "oriole": ("Oriole · Oracle Cloud", ":sunrise:"),
     "lark": ("Lark · Android", ":iphone:"),
+    "puffin": ("Puffin · Small Business Server", ":house_with_garden:"),
 }
 
 def main(argv):
