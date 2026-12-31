@@ -267,6 +267,23 @@ and says OK before it goes in. Finch checks folderbird-web, Swift the Windows
 app, Falcon anything on the live servers. Wren's research, reviews and emails
 are unchanged.
 
+*Delegated small approvals (Majid, typed in the coordinator's chat,
+2026-12-31 16:35 Riyadh):* "I authorize my assistant to approve precisely
+scoped, reviewed staging-only merges, build/test runs and routine technical
+actions on my behalf, strictly under US $5 per action and US $10 total per
+Riyadh day, within the remaining verified budget." So a Wren approval in
+Slack now counts as Majid's go, but only for an action that meets all of these:
+- it is staging-only, already reviewed (Heron OK), exactly scoped (head SHA,
+  run, cap) and under $5;
+- the day's total stays under $10, counted by Riyadh day;
+- it is not a duplicate run and not an open-ended retry.
+
+Still Majid's own words only: production deployment, public release, customer
+data changes, customer communication, sensitive access, irreversible
+deletion, signing. The coordinator keeps the ledger in
+`team/notes/delegated-approvals.md` (date, approver, action, scope, cap,
+actual cost).
+
 **Mail desk (not a Claude Code session).** "Email sending setup" is a Claude in
 Chrome chat on cloudpc that sends mail by typing in Majid's Titan webmail tab
 (`secureserver.titan.email/mail/`). It shows Majid every email and sends only
