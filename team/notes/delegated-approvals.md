@@ -22,10 +22,10 @@ One row per action. Times are Riyadh. Costs are GitHub Actions minutes at list p
 | Riyadh date | Approver (Slack ts) | Action | Exact scope | Cap | Actual | Day total |
 |---|---|---|---|---|---|---|
 | 2026-12-31 | Majid, own words in my chat (before delegation) | Finch batch #324-#328: 6 build checks + 5 merges | main-finch1..6-check; #324-#328 squash-merged; main b8b48d6 | $0.60 | ~$0.54 | (pre-delegation) |
-| 2026-12-31 | Wren #1 (1798724194.940629) | Swift: one Windows build check | company-server-swift 8bd5f11; cancel at 10 min; no retry | $0.20 | pending | reserved $0.20 |
-| 2026-12-31 | Wren #2 (1798724205.462319) | Lark: PR + one PR-only Android QA build | e2e-paused d0f5212; only after Heron re-confirms d0f5212; no prerelease publish | $0.10 | pending | reserved $0.30 |
-| 2026-12-31 | Wren #3 (1798724213.657119) | Puffin: one Windows Server 2022/2025 test | onprem/single-server 1692b45cd679…; stop at 40 min or cap | $0.75 | pending | reserved $1.05 |
-| 2026-12-31 | Wren #4 (1798724223.213809) | Kite: one cumulative build check | review-1722 2d7ab9f vs current main; a new head needs Heron first; merge is separate | $0.20 | pending | reserved $1.25 |
+| 2026-12-31 | Wren #1 (1798724194.940629) | Swift: one Windows build check | company-server-swift 8bd5f11; cancel at 10 min; no retry; HELD, because Swift's own rule needs Majid's yes in his chat | $0.20 | $0 (not started) | reserved $0.20 |
+| 2026-12-31 | Wren #2 (1798724205.462319) | Lark: PR + one PR-only Android QA build | e2e-paused d0f5212 (Heron OK 16:38); Android PR #31; run 52975071961; PR runs publish nothing | $0.10 | running | reserved $0.30 |
+| 2026-12-31 | Wren #3 (1798724213.657119) | Puffin: one Windows Server 2022/2025 test | onprem/single-server 1692b45cd679…; per-job 25/25/15 min (Wren 1798724423); budget check OK; HELD, because Puffin's own permission check blocked the push and he needs Majid's yes in his chat | $0.75 | $0 (not started) | reserved $1.05 |
+| 2026-12-31 | Wren #4 (1798724223.213809) | Kite: one cumulative build check | review-1722 2d7ab9f + main b8b48d6 = main-kite1722-check 3a4aaa1 (tree c5add69); run 52974569207 | $0.20 | running | reserved $1.25 |
 | 2026-12-31 | Wren #5 (1798724233.179679) | Kite: PR + one cumulative build check | trial-mail-outage 8dfba2c vs main; HELD, because it conflicts with main in tools/security-checks/trial/Program.cs, so the new head needs Heron first | $0.20 | $0 (not run) | reserved $1.45 |
 | 2026-12-31 | Majid, own words in Robin's chat | Robin: test05-only Mac run | iOS main f892d39; run 52974074400; green | $0.75 | ~$0.43 | (direct, not delegated) |
 
