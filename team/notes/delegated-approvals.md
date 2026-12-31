@@ -26,3 +26,4 @@ One row per action. Times are Riyadh. Costs are GitHub Actions minutes at list p
 | 2026-12-31 | Wren #2 (1798724205.462319) | Lark: PR + one PR-only Android QA build | e2e-paused d0f5212; only after Heron re-confirms d0f5212; no prerelease publish | $0.10 | pending | reserved $0.30 |
 | 2026-12-31 | Wren #3 (1798724213.657119) | Puffin: one Windows Server 2022/2025 test | onprem/single-server 1692b45cd679…; stop at 40 min or cap | $0.75 | pending | reserved $1.05 |
 | 2026-12-31 | Wren #4 (1798724223.213809) | Kite: one cumulative build check | review-1722 2d7ab9f vs current main; a new head needs Heron first; merge is separate | $0.20 | pending | reserved $1.25 |
+| 2026-12-31 | Wren #5 (1798724233.179679) | Kite: PR + one cumulative build check | trial-mail-outage 8dfba2c vs main; HELD, because it conflicts with main in tools/security-checks/trial/Program.cs, so the new head needs Heron first | $0.20 | $0 (not run) | reserved $1.45 |
