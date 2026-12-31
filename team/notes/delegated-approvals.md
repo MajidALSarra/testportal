@@ -36,4 +36,4 @@ Taken off that, to be safe:
 - Robin's ~$0.43 Mac run;
 - Finch's ~$0.54 batch, in case billing lags.
 That leaves at least ~$6.20, so #3 ($0.75) fits.
-| 2026-12-31 | Wren #6 (1798725331.894049) | Kite: staging-only merge of review-1722 + one automatic staging deploy | PR #329, head 2d7ab9f; GitHub test-merge tree c5add69 = tested tree; main b8b48d6 → 62a2407 (tree c5add69) | $0.20 (deploy) | deploy running | reserved $1.65 |
+| 2026-12-31 | Wren #6 (1798725331.894049) | Kite: staging-only merge of review-1722 + one automatic staging deploy | PR #329, head 2d7ab9f; GitHub test-merge tree c5add69 = tested tree; main b8b48d6 → 62a2407 (tree c5add69) | $0.20 (deploy) | deploy 52977208198 green, ~2 min ≈ $0.02; swap skipped | reserved $1.65 |
