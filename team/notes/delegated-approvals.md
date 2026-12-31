@@ -37,7 +37,7 @@ Taken off that, to be safe:
 - Finch's ~$0.54 batch, in case billing lags.
 That leaves at least ~$6.20, so #3 ($0.75) fits.
 | 2026-12-31 | Wren #6 (1798725331.894049) | Kite: staging-only merge of review-1722 + one automatic staging deploy | PR #329, head 2d7ab9f; GitHub test-merge tree c5add69 = tested tree; main b8b48d6 → 62a2407 (tree c5add69) | $0.20 (deploy) | deploy 52977208198 green, ~2 min ≈ $0.02; swap skipped | reserved $1.65 |
-| 2026-12-31 | Wren #7 (1798725761.802839) | Lark: one push of 1efdaa8 to test-build/qa-apk-1141 (qa-apk.yml only) | QA 1.1.41/57; one 20-min job; private 7-day artifact; no PR, merge or publish; Majid then approved it in Lark's chat; one push; run 52983052804 | $0.20 | running | reserved $1.85 |
+| 2026-12-31 | Wren #7 (1798725761.802839) | Lark: one push of 1efdaa8 to test-build/qa-apk-1141 (qa-apk.yml only) | QA 1.1.41/57; one 20-min job; private 7-day artifact; no PR, merge or publish; Majid then approved it in Lark's chat; one push; run 52983052804 GREEN, 4 billed min; app-qa sha256 ed98e0f3…74c8 | $0.20 | ~$0.03 | reserved $1.85 |
 
 ## Overrun found 17:30 Riyadh (my mistake, Coordinator)
 build-check.yml also runs on `pull_request` to main (added 13 Dec, #211). I did not account for this. Opening PRs #324-#329, and Finch's pushes to the PR branches, each started a build check of its own that nobody approved:
