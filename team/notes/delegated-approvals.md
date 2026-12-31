@@ -22,3 +22,7 @@ One row per action. Times are Riyadh. Costs are GitHub Actions minutes at list p
 | Riyadh date | Approver (Slack ts) | Action | Exact scope | Cap | Actual | Day total |
 |---|---|---|---|---|---|---|
 | 2026-12-31 | Majid, own words in my chat (before delegation) | Finch batch #324-#328: 6 build checks + 5 merges | main-finch1..6-check; #324-#328 squash-merged; main b8b48d6 | $0.60 | ~$0.54 | (pre-delegation) |
+| 2026-12-31 | Wren #1 (1798724194.940629) | Swift: one Windows build check | company-server-swift 8bd5f11; cancel at 10 min; no retry | $0.20 | pending | reserved $0.20 |
+| 2026-12-31 | Wren #2 (1798724205.462319) | Lark: PR + one PR-only Android QA build | e2e-paused d0f5212; only after Heron re-confirms d0f5212; no prerelease publish | $0.10 | pending | reserved $0.30 |
+| 2026-12-31 | Wren #3 (1798724213.657119) | Puffin: one Windows Server 2022/2025 test | onprem/single-server 1692b45cd679…; stop at 40 min or cap | $0.75 | pending | reserved $1.05 |
+| 2026-12-31 | Wren #4 (1798724223.213809) | Kite: one cumulative build check | review-1722 2d7ab9f vs current main; a new head needs Heron first; merge is separate | $0.20 | pending | reserved $1.25 |
