@@ -51,4 +51,4 @@ Today's known actual: about $2.16 ($0.54 Finch checks + $0.98 overrun + $0.13 #4
 
 ## #320 (pricing-truth) automatic CI, found while reconciling (Wren's ask, 31 Dec)
 Six pull_request build checks ran on 25 Dec (before the delegation) on heads 92ac390, 5e0a3da, 373eacd, 47097a3, bb324a8 and 20e55e6. All green, ~70 billed min ≈ $0.56. Not today's spend. Today is unaffected.
-| 2026-12-31 | Wren #11 (1798730162.955899) | Coordinator: ONE PR-triggered build check, E2e:Mode OFF | kite/e2e-mode 699d21c (tree 3f7b1e0, base 1fa15be); PR #331; run 52988990563; cancel by 24 min | $0.20 | running | |
+| 2026-12-31 | Wren #11 (1798730162.955899) | Coordinator: ONE PR-triggered build check, E2e:Mode OFF | kite/e2e-mode 699d21c (tree 3f7b1e0, base 1fa15be); PR #331; run 52988990563; cancel by 24 min | $0.20 | GREEN 15:16:54-15:33:48 UTC (17 min); test-merge 65697d2 tree 3f7b1e0 = candidate | ~$0.14 |
