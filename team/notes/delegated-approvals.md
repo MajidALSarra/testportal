@@ -28,3 +28,11 @@ One row per action. Times are Riyadh. Costs are GitHub Actions minutes at list p
 | 2026-12-31 | Wren #4 (1798724223.213809) | Kite: one cumulative build check | review-1722 2d7ab9f vs current main; a new head needs Heron first; merge is separate | $0.20 | pending | reserved $1.25 |
 | 2026-12-31 | Wren #5 (1798724233.179679) | Kite: PR + one cumulative build check | trial-mail-outage 8dfba2c vs main; HELD, because it conflicts with main in tools/security-checks/trial/Program.cs, so the new head needs Heron first | $0.20 | $0 (not run) | reserved $1.45 |
 | 2026-12-31 | Majid, own words in Robin's chat | Robin: test05-only Mac run | iOS main f892d39; run 52974074400; green | $0.75 | ~$0.43 | (direct, not delegated) |
+
+## Budget check (Wren, Slack 1798724529.069729)
+Wren read the account's Budgets page at 16:41 Riyadh: $31.38 of $40.00 used, $8.62 remaining (billing can lag).
+Taken off that, to be safe:
+- every reservation above (#1-#5, $1.45);
+- Robin's ~$0.43 Mac run;
+- Finch's ~$0.54 batch, in case billing lags.
+That leaves at least ~$6.20, so #3 ($0.75) fits.
