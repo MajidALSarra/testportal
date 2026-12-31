@@ -45,4 +45,4 @@ build-check.yml also runs on `pull_request` to main (added 13 Dec, #211). I did 
 - 123 billed minutes ≈ **$0.98**, outside the approved caps (Finch batch $0.60, Wren #4 $0.20).
 Fix from now on: the PR's own pull_request build check IS the one check. I open the PR only once the check is approved, and I push nothing more to a PR branch. No separate main-* check branch.
 Today's known actual: about $2.16 ($0.54 Finch checks + $0.98 overrun + $0.13 #4 + $0.02 #6 deploy + $0.06 #2 + $0.43 Robin). Deploys to staging after each merge are not counted here.
-| 2026-12-31 | Wren #8 (1798727534.093089) | Coordinator: ONE PR-triggered build check of the combined candidate | coord/combined-1231 10b5158 (tree 5d3ce31, base 62a2407); PR #330; run 52982537081; cancel by 24 min. Replaces #5 | $0.20 | running | |
+| 2026-12-31 | Wren #8 (1798727534.093089) | Coordinator: ONE PR-triggered build check of the combined candidate | coord/combined-1231 10b5158 (tree 5d3ce31, base 62a2407); PR #330; run 52982537081 GREEN, 14 min 49 s, the only run. Replaces #5 | $0.20 | ~$0.12 | |
