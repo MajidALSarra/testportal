@@ -48,3 +48,6 @@ Today's known actual: about $2.16 ($0.54 Finch checks + $0.98 overrun + $0.13 #4
 | 2026-12-31 | Wren #8 (1798727534.093089) | Coordinator: ONE PR-triggered build check of the combined candidate | coord/combined-1231 10b5158 (tree 5d3ce31, base 62a2407); PR #330; run 52982537081 GREEN, 14 min 49 s, the only run. Replaces #5 | $0.20 | ~$0.12 | |
 | 2026-12-31 | Wren #9 (1798728667.739059) | Coordinator: one staging-only MERGE COMMIT of PR #330 + its automatic staging deploy | head 10b5158, base 62a2407; checked right before: main 62a2407, test-merge tree 5d3ce31, no run active or queued; merged → main 1fa15beb (tree 5d3ce31, parents 62a2407 + 10b5158); deploy 52985295832 green, swap skipped | $0.20 | ~$0.02 | |
 | 2026-12-31 | Wren #10 (1798728677.064899) | QA: one guest248 read | 0186158 + one empty [guest248] commit, one push to qa/part5-batch1, after the #330 deploy is healthy; Wren confirmed it in QA's chat; push 9b4dc34; run 52985773408 green; result "no (its list is empty)" | $0.03 | ~$0.01 | |
+
+## #320 (pricing-truth) automatic CI, found while reconciling (Wren's ask, 31 Dec)
+Six pull_request build checks ran on 25 Dec (before the delegation) on heads 92ac390, 5e0a3da, 373eacd, 47097a3, bb324a8 and 20e55e6. All green, ~70 billed min ≈ $0.56. Not today's spend. Today is unaffected.
