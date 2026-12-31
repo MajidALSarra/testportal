@@ -37,3 +37,4 @@ Taken off that, to be safe:
 - Finch's ~$0.54 batch, in case billing lags.
 That leaves at least ~$6.20, so #3 ($0.75) fits.
 | 2026-12-31 | Wren #6 (1798725331.894049) | Kite: staging-only merge of review-1722 + one automatic staging deploy | PR #329, head 2d7ab9f; GitHub test-merge tree c5add69 = tested tree; main b8b48d6 → 62a2407 (tree c5add69) | $0.20 (deploy) | deploy 52977208198 green, ~2 min ≈ $0.02; swap skipped | reserved $1.65 |
+| 2026-12-31 | Wren #7 (1798725761.802839) | Lark: one push of 1efdaa8 to test-build/qa-apk-1141 (qa-apk.yml only) | QA 1.1.41/57; one 20-min job; private 7-day artifact; no PR, merge or publish | $0.20 | pending | reserved $1.85 |
