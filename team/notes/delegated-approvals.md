@@ -61,5 +61,7 @@ Budget: Wren read $0.00 of $40.00 used for the new month (about 11:07 Riyadh).
 
 | Date | Approver | Action | Scope | Cap | Result | Cost |
 |---|---|---|---|---|---|---|
-| 2027-01-01 | Wren #13 (1798790830.792689) | Robin: ONE Mac test run | iOS 2fb6d70 (Heron OK 10:48), iPhone 17 Pro simulator, hard stop 18 min | $1.20 | passed to Robin, who may hold for Majid's own yes | |
-| 2027-01-01 | Majid ("approve all", typed in Lark's chat, reported by Lark) | Lark: ONE private QA APK build | Android 5b620e4, 1.1.42/58 (Heron OK 11:07), test-build/qa-apk-1142 | $0.10 | go sent | |
+| 2027-01-01 | Wren #13 (1798790830.792689) | Robin: ONE Mac test run | iOS 2fb6d70 (Heron OK 10:48), iPhone 17 Pro simulator, hard stop 18 min | $1.20 | Majid also said yes in Robin's chat (reported by Robin 11:39 Riyadh); run started; same run as #13 | |
+| 2027-01-01 | Majid ("approve all", typed in Lark's chat, reported by Lark) | Lark: ONE private QA APK build | Android 5b620e4, 1.1.42/58 (Heron OK 11:07), test-build/qa-apk-1142 | $0.10 | push blocked by Lark's permission check at 11:09; waits for Majid's yes in Lark's chat; $0 | |
+
+iOS rule (Majid in Robin's chat, reported by Robin, 1 Jan): the assistant may approve precisely scoped, reviewed iOS test runs, under $5 each and $10 a Riyadh day in total. Not merges, signing, release, publication, sensitive access or customer data. Each request to Robin needs: exact commit, limit, cap, link to the approver's post, and what is left of the day's $10.
