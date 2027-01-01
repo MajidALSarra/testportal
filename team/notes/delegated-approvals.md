@@ -55,3 +55,11 @@ Six pull_request build checks ran on 25 Dec (before the delegation) on heads 92a
 
 ## Riyadh day 2026-12-31: close (written 03:07 Riyadh on 1 Jan)
 Known spend: about $2.16 up to #10, then #11 (~$0.14). Total about $2.30, under the $10/day cap. #12 (merge #331) is HELD until R-COUNT is done. R-COUNT has not run. Nothing is carried into 1 Jan.
+
+## Riyadh day 2027-01-01
+Budget: Wren read $0.00 of $40.00 used for the new month (about 11:07 Riyadh).
+
+| Date | Approver | Action | Scope | Cap | Result | Cost |
+|---|---|---|---|---|---|---|
+| 2027-01-01 | Wren #13 (1798790830.792689) | Robin: ONE Mac test run | iOS 2fb6d70 (Heron OK 10:48), iPhone 17 Pro simulator, hard stop 18 min | $1.20 | passed to Robin, who may hold for Majid's own yes | |
+| 2027-01-01 | Majid ("approve all", typed in Lark's chat, reported by Lark) | Lark: ONE private QA APK build | Android 5b620e4, 1.1.42/58 (Heron OK 11:07), test-build/qa-apk-1142 | $0.10 | go sent | |
