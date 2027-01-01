@@ -65,3 +65,5 @@ Budget: Wren read $0.00 of $40.00 used for the new month (about 11:07 Riyadh).
 | 2027-01-01 | Majid ("approve all", typed in Lark's chat, reported by Lark) | Lark: ONE private QA APK build | Android 5b620e4, 1.1.42/58 (Heron OK 11:07), test-build/qa-apk-1142 | $0.10 | Majid said yes in Lark's chat. Run 53114302343 GREEN, 3 billed min; APK sha256 c62f6987…48e6; no PR, merge or publication (Lark) | ~$0.02 |
 
 iOS rule (Majid in Robin's chat, reported by Robin, 1 Jan): the assistant may approve precisely scoped, reviewed iOS test runs, under $5 each and $10 a Riyadh day in total. Not merges, signing, release, publication, sensitive access or customer data. Each request to Robin needs: exact commit, limit, cap, link to the approver's post, and what is left of the day's $10.
+
+Close of 2027-01-01 (Riyadh): known spend about $0.76 (iOS run ~$0.74, QA APK ~$0.02). QA's #285 reads, if any ran (~$0.02 each), are not included yet. #12 (merge #331) stays HELD: Majid's test site hold (1 Jan evening) is still on, and R-COUNT comes first.
